@@ -5,7 +5,7 @@
 - [[팀시간표 | 팀시간표]]
 
 ### 표준 문서
--[[jado UI library | jado UI library]]
+- [[jado UI library | jado UI library]]
 ### 회의록
 - WEEK1
   - [[2015.3.06 (팀원칙&기획) | 2014.3.06]]
