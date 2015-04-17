@@ -6,6 +6,7 @@
 
 ### 표준 문서
 - [[Restful API (Class 설계) | Restful API (Class 설계)]]
+- [[Restful API (URL 설계) | Restful API (URL 설계)]]
 - [[jado UI library | jado UI library]]
 - [[jado 서버 셋팅 기록 | jado 서버 셋팅 기록]]
 
