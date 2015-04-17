@@ -1,3 +1,4 @@
+#URL Index
 객체 | Class명 | URL
 ----|------|----
 사용자 | User | /user
@@ -13,6 +14,17 @@
 카트 | Cart | /{shop}/cart
 결제 | Payment | /{shop}/cart/payment
 
+  
+  
+  
+#URL 세부설계
+###사용자(User)
 
-
-
+* Path: /user
+* Controller: UserController, SignUpController, LoginController, LogoutController, MailAuthController
+* URL
+  
+URL | Method | Function | Task
+----|----|----|----
+/user | GET | userGet(returnUrl) | 회원가입 양식
+/user | POST | userPost(userId, password, name, phone, address, returnUrl, shopUrl, shopPhone, bank, bankAccount, isSeller) | 회원가입
