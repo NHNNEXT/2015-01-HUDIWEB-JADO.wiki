@@ -29,7 +29,7 @@ class Seller extends User {
 }
 ```
   
-###샵(Shop)
+###쇼핑몰(Shop)
 ```
 class Shop {
 	private String url;
