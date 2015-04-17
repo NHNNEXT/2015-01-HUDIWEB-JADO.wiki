@@ -25,7 +25,7 @@
 
 Controller | URL | Method | Function | Task
 ----|----|----|----|----
-SignUpController | Controller | / | GET | viewMainPage() | 메인 페이지
+SignUpController | | / | GET | viewMainPage() | 메인 페이지
   
   
 ###사용자(User)
