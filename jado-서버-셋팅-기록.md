@@ -291,6 +291,11 @@ sudo service mysql stop
 sudo service mysql start
 ```
 
+> mysql에 들어가서 utf-8 로 잘 바뀌어 있는지 확인
+```
+status
+```
+
 > 혹시 MySQL을 종료하고 시작할 때 아래와 같은 경고가 떠서 걱정이 된다면?
 <br>sudo: unable to resolve host 어떤계정이름
 
